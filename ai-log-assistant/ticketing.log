@@ -1,0 +1,69 @@
+2026-10-29T21:54:17.643+03:00  INFO 24920 --- [ticketing] [main] c.n.ticketing.TicketingApplication       : Starting TicketingApplication using Java 21.0.5 with PID 24920 (D:\CoursesProjects\Spring Boot Internship Netpoint 2026\ticketing\target\classes started by ADMIN in D:\CoursesProjects\Spring Boot Internship Netpoint 2026\ticketing)
+2026-10-29T21:54:17.653+03:00  INFO 24920 --- [ticketing] [main] c.n.ticketing.TicketingApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-10-29T21:54:18.232+03:00  INFO 24920 --- [ticketing] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-10-29T21:54:18.281+03:00  INFO 24920 --- [ticketing] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 43 ms. Found 7 JPA repository interfaces.
+2026-10-29T21:54:18.672+03:00  INFO 24920 --- [ticketing] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-10-29T21:54:18.682+03:00  INFO 24920 --- [ticketing] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-10-29T21:54:18.682+03:00  INFO 24920 --- [ticketing] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-10-29T21:54:18.722+03:00  INFO 24920 --- [ticketing] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-10-29T21:54:18.722+03:00  INFO 24920 --- [ticketing] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1037 ms
+2026-10-29T21:54:18.818+03:00  INFO 24920 --- [ticketing] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-10-29T21:54:18.871+03:00  INFO 24920 --- [ticketing] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-10-29T21:54:18.905+03:00  INFO 24920 --- [ticketing] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-10-29T21:54:19.144+03:00  INFO 24920 --- [ticketing] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-10-29T21:54:19.165+03:00  INFO 24920 --- [ticketing] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-10-29T21:54:19.281+03:00  INFO 24920 --- [ticketing] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@cae2a97
+2026-10-29T21:54:19.282+03:00  INFO 24920 --- [ticketing] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-10-29T21:54:19.316+03:00  WARN 24920 --- [ticketing] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-10-29T21:54:19.992+03:00  INFO 24920 --- [ticketing] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-10-29T21:54:20.148+03:00  INFO 24920 --- [ticketing] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-10-29T21:54:20.407+03:00  INFO 24920 --- [ticketing] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name myUserDetailsService
+2026-10-29T21:54:20.453+03:00  INFO 24920 --- [ticketing] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-10-29T21:54:20.812+03:00  WARN 24920 --- [ticketing] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-10-29T21:54:21.225+03:00  INFO 24920 --- [ticketing] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-10-29T21:54:21.231+03:00  INFO 24920 --- [ticketing] [main] c.n.ticketing.TicketingApplication       : Started TicketingApplication in 3.905 seconds (process running for 4.197)
+2026-10-29T21:54:21.306+03:00  INFO 24920 --- [ticketing] [scheduling-1] c.n.t.Service.ReservationExpiryService   : Found 4 expired reservations. Releasing seats...
+2026-10-29T21:59:55.777+03:00  INFO 24920 --- [ticketing] [http-nio-8082-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-10-29T21:59:55.778+03:00  INFO 24920 --- [ticketing] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-10-29T21:59:55.779+03:00  INFO 24920 --- [ticketing] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-10-29T22:04:51.239+03:00  INFO 24920 --- [ticketing] [scheduling-1] c.n.t.Service.ReservationExpiryService   : Found 1 expired reservations. Releasing seats...
+2026-10-29T22:09:43.786+03:00  INFO 24920 --- [ticketing] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-10-29T22:09:43.788+03:00  INFO 24920 --- [ticketing] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-10-29T22:09:43.790+03:00  INFO 24920 --- [ticketing] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-10-29T22:09:46.277+03:00  INFO 24512 --- [ticketing] [main] c.n.ticketing.TicketingApplication       : Starting TicketingApplication using Java 21.0.5 with PID 24512 (D:\CoursesProjects\Spring Boot Internship Netpoint 2026\ticketing\target\classes started by ADMIN in D:\CoursesProjects\Spring Boot Internship Netpoint 2026\ticketing)
+2026-10-29T22:09:46.278+03:00  INFO 24512 --- [ticketing] [main] c.n.ticketing.TicketingApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-10-29T22:09:46.740+03:00  INFO 24512 --- [ticketing] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-10-29T22:09:46.782+03:00  INFO 24512 --- [ticketing] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 37 ms. Found 7 JPA repository interfaces.
+2026-10-29T22:09:47.087+03:00  INFO 24512 --- [ticketing] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-10-29T22:09:47.095+03:00  INFO 24512 --- [ticketing] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-10-29T22:09:47.095+03:00  INFO 24512 --- [ticketing] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-10-29T22:09:47.128+03:00  INFO 24512 --- [ticketing] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-10-29T22:09:47.128+03:00  INFO 24512 --- [ticketing] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 825 ms
+2026-10-29T22:09:47.203+03:00  INFO 24512 --- [ticketing] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-10-29T22:09:47.238+03:00  INFO 24512 --- [ticketing] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-10-29T22:09:47.256+03:00  INFO 24512 --- [ticketing] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-10-29T22:09:47.412+03:00  INFO 24512 --- [ticketing] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-10-29T22:09:47.425+03:00  INFO 24512 --- [ticketing] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-10-29T22:09:47.519+03:00  INFO 24512 --- [ticketing] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1c6ac73c
+2026-10-29T22:09:47.520+03:00  INFO 24512 --- [ticketing] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-10-29T22:09:47.545+03:00  WARN 24512 --- [ticketing] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-10-29T22:09:48.118+03:00  INFO 24512 --- [ticketing] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-10-29T22:09:48.214+03:00  INFO 24512 --- [ticketing] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-10-29T22:09:48.411+03:00  INFO 24512 --- [ticketing] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name myUserDetailsService
+2026-10-29T22:09:48.456+03:00  INFO 24512 --- [ticketing] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-10-29T22:09:48.788+03:00  WARN 24512 --- [ticketing] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-10-29T22:09:49.149+03:00  INFO 24512 --- [ticketing] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-10-29T22:09:49.156+03:00  INFO 24512 --- [ticketing] [main] c.n.ticketing.TicketingApplication       : Started TicketingApplication in 3.102 seconds (process running for 3.328)
+2026-10-29T22:09:57.578+03:00  INFO 24512 --- [ticketing] [http-nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-10-29T22:09:57.578+03:00  INFO 24512 --- [ticketing] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-10-29T22:09:57.579+03:00  INFO 24512 --- [ticketing] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-10-29T22:09:58.166+03:00  INFO 24512 --- [ticketing] [http-nio-8082-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 327 ms
+2026-10-29T22:14:18.059+03:00  WARN 24512 --- [ticketing] [http-nio-8082-exec-2] c.n.t.Controller.GlobalExceptionHandler  : Reservation error: Reservation not found path:/api/reservations/15/cancel
+2026-10-29T22:14:25.957+03:00  WARN 24512 --- [ticketing] [http-nio-8082-exec-1] c.n.t.Controller.GlobalExceptionHandler  : Reservation error: Cannot cancel a reservation with status: EXPIRED path:/api/reservations/1/cancel
+2026-10-29T22:14:52.834+03:00  WARN 24512 --- [ticketing] [http-nio-8082-exec-8] c.n.t.Controller.GlobalExceptionHandler  : Reservation error: Cannot cancel a reservation with status: EXPIRED path:/api/reservations/1/cancel
+2026-10-29T22:15:49.168+03:00  INFO 24512 --- [ticketing] [scheduling-1] c.n.t.Service.ReservationExpiryService   : Found 1 expired reservations. Releasing seats...
+2026-10-29T22:16:00.174+03:00  WARN 24512 --- [ticketing] [http-nio-8082-exec-9] c.n.t.Controller.GlobalExceptionHandler  : Reservation error: Cannot cancel a reservation with status: EXPIRED path:/api/reservations/7/cancel
+2026-10-29T22:16:01.668+03:00  WARN 24512 --- [ticketing] [http-nio-8082-exec-4] c.n.t.Controller.GlobalExceptionHandler  : Reservation error: Cannot cancel a reservation with status: EXPIRED path:/api/reservations/7/cancel
+2026-10-29T22:20:18.440+03:00  INFO 24512 --- [ticketing] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-10-29T22:20:18.442+03:00  INFO 24512 --- [ticketing] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-10-29T22:20:18.444+03:00  INFO 24512 --- [ticketing] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

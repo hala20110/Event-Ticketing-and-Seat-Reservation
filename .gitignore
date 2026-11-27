@@ -37,3 +37,9 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# Python RAG Assistant
+ai-log-assistant/venv/
+ai-log-assistant/__pycache__/
+ai-log-assistant/chroma_db/
+ai-log-assistant/.env
